@@ -1,0 +1,12 @@
+tvhome-order 1
+dock com.netflix.ninja,com.amazon.amazonvideo.livingroom,com.google.android.youtube.tv,in.startv.hotstar
+com.nuvio.tv/.launcher.AppIconDefault
+org.smarttube.stable/com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity
+com.ion.tv/.TvLauncherActivity
+com.s0und.s0undtv/.activities.MainActivity
+com.phlox.tvwebbrowser.gecko/com.phlox.tvwebbrowser.activity.main.MainActivity
+is.xyz.mpv/.MainActivity
+dev.imranr.obtainium/.MainActivity
+org.localsend.localsend_app/.MainActivity
+me.zhanghai.android.files/.filelist.FileListActivity
+com.gelab.devenab/.MainActivity

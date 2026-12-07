@@ -1,0 +1,7 @@
+# Relevant system settings only (no accounts, location, or network identifiers)
+window_animation_scale=0
+transition_animation_scale=0
+animator_duration_scale=0
+wifi_on=1
+# wifi intentionally left ON for LocalSend discovery/visibility
+# wallpaper_rotation_minutes=0 (single static wallpaper, no slideshow)

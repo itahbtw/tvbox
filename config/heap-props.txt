@@ -1,0 +1,11 @@
+# Excerpt from /vendor/build.prop — full file intentionally excluded.
+# Values sized for REAL 1 GB RAM (firmware fakes 4 GB).
+# Original fake-4GB values in comments.
+
+dalvik.vm.heapsize=192m            # was 384m
+dalvik.vm.heapgrowthlimit=128m     # was 256m
+dalvik.vm.heapstartsize=16m        # was 50m
+dalvik.vm.heaptargetutilization=0.75
+dalvik.vm.heapminfree=512k
+dalvik.vm.heapmaxfree=8m
+ro.config.low_ram=true

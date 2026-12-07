@@ -1,0 +1,5 @@
+on property:sys.boot_completed=1
+    write /sys/devices/system/cpu/cpufreq/policy0/interactive/hispeed_freq 1000000
+    write /sys/devices/system/cpu/cpufreq/policy0/interactive/io_is_busy 1
+    write /sys/module/lowmemorykiller/parameters/minfree 16384,28672,36864,46080,57344,81920
+    write /proc/sys/vm/vfs_cache_pressure 50

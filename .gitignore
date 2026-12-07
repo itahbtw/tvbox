@@ -1,0 +1,6 @@
+*.apk
+*.bak
+katniss-backup/
+build.prop
+*.img
+.DS_Store

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="dock_opacity" value="30" />
+    <long name="settings_revision" value="9" />
+    <string name="wallpaper_choice">01.jpg</string>
+    <string name="theme_signature">REDACTED</string>
+    <int name="columns" value="5" />
+</map>

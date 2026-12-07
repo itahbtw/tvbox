@@ -1,0 +1,16 @@
+# RUN_IN_BACKGROUND app-op decisions (apps remain launchable in foreground)
+com.s0und.s0undtv=ignore
+com.ion.tv=ignore
+org.smarttube.stable=ignore
+com.nuvio.tv=ignore
+is.xyz.mpv=ignore
+com.phlox.tvwebbrowser.gecko=ignore
+org.localsend.localsend_app=ignore
+dev.imranr.obtainium=ignore
+me.zhanghai.android.files=ignore
+
+# Untouched / allowed
+com.gelab.devenab=allow
+
+# Removed entirely (not merely disabled)
+com.google.android.katniss=REMOVED

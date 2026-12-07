@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="image">01.jpg</string>
+    <string name="collection">01.jpg:420727;</string>
+    <long name="changed" value="0" />
+</map>
